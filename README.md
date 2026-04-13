@@ -74,7 +74,7 @@ Infra:
 ## 4. Instalasi (Tanpa Docker)
 
 ```bash
-git clone https://github.com/viqhyae/maklon-kosmetik-indonesia.git mki
+git clone https://github.com/viqhyae/mki-db-old.git mki
 cd mki
 composer install
 npm install
@@ -113,7 +113,7 @@ DB_PASSWORD=
 ## 5. Instalasi (Docker)
 
 ```bash
-git clone https://github.com/viqhyae/maklon-kosmetik-indonesia.git mki
+git clone https://github.com/viqhyae/mki-db-old.git mki
 cd mki
 cp .env.example .env
 docker compose up -d --build
@@ -252,3 +252,9 @@ routes/
 - Jangan edit file hasil build di `public/build`.
 - Wajib backup DB sebelum migrasi produksi.
 - Simpan kredensial `.env` di secret manager, jangan commit ke Git.
+
+## 12. Panduan Go-Live
+
+Panduan lengkap step by step untuk meng-onlinekan website ada di:
+
+- [docs/PANDUAN_GO_LIVE.md](docs/PANDUAN_GO_LIVE.md)
